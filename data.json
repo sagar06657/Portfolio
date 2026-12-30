@@ -1,0 +1,176 @@
+{
+  "personal": {
+    "name": "Sagar Thapa Magar",
+    "title": "Developer & Designer",
+    "tagline": "I build fast, accessible websites and apps people enjoy using.",
+    "email": "sa.thapa202@gmail.com",
+    "social": {
+      "github": "github.com/sagar06657",
+      "linkedin": "in/sagar-thapa-magar-5845a4330",
+      "email": "sa.thapa202@gmail.com"
+    },
+    "photo": "",
+    "availability": "Available for new work from next month"
+  },
+  "roles": [
+    "fast websites.",
+    "accessible interfaces.",
+    "design systems.",
+    "things people enjoy using."
+  ],
+  "sections": {
+    "about": {
+      "title": "About me",
+      "intro": "I started building websites for friends' small businesses, and I've been hooked on making the web clearer and faster ever since. Today I work on product interfaces, design systems, and marketing sites.",
+      "paragraphs": [
+        "I care about the details users feel but rarely notice: quick load times, sensible keyboard navigation, and layouts that hold up on every screen size.",
+        "Away from the screen, you'll find me hiking, cooking something ambitious, or reading about typography."
+      ],
+      "badges": [
+        {
+          "label": "Based in",
+          "value": "Nawalpur, Nepal"
+        },
+        {
+          "label": "Experience",
+          "value": "BCA Student"
+        },
+        {
+          "label": "Focus",
+          "value": "Front-end, accessibility, performance"
+        },
+        {
+          "label": "Languages",
+          "value": "Nepali, English, Hindi"
+        }
+      ]
+    },
+    "skills": {
+      "title": "Skills",
+      "subtitle": "The tools I reach for most often.",
+      "categories": [
+        {
+          "title": "Front-end",
+          "items": [
+            "HTML5",
+            "CSS3",
+            "JavaScript",
+            "Tailwind CSS",
+            "React",
+            "Next.js"
+          ]
+        },
+        {
+          "title": "Backend and Frameworks",
+          "items": [
+            "Core PHP",
+            "Laravel",
+            "Django Python",
+            "Node.js"
+          ]
+        },
+        {
+          "title": "Design and Workflow",
+          "items": [
+            "Figma",
+            "Git and GitHub",
+            "Responsive design",
+            "Adobe Photoshop",
+            "Adobe Illustrator",
+            "Logo Design",
+            "Banner Design",
+            "Poster Design",
+            "Photography"
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "subtitle": "A few things I've built recently. Replace these with your own work.",
+      "filters": [
+        "all",
+        "web",
+        "mobile",
+        "design"
+      ],
+      "items": [
+        {
+          "id": 1,
+          "category": "web",
+          "name": "Luga Lagau - Ecommerce Website",
+          "description": "A fully functional ecommerce website for clothing with product search, payment integration, and checkout flow. Built with core PHP and Tailwind CSS for a responsive, modern UI.",
+          "role": "Full-stack development",
+          "tags": [
+            "PHP",
+            "Tailwind CSS",
+            "Payment Gateway",
+            "MySQL",
+            "HTML5",
+            "JavaScript"
+          ],
+          "cta": {
+            "label": "View project",
+            "url": "https://github.com/sagar06657/luga-lagau"
+          },
+          "cta2": {
+            "label": "Live demo",
+            "url": "https://github.com/sagar06657/luga-lagau"
+          }
+        },
+        {
+          "id": 2,
+          "category": "web",
+          "name": "Expense Tracker - Django Python",
+          "description": "A web application to track personal expenses with user authentication, data visualization, and reporting. Built with Django Python for the back-end and SQLite for the database.",
+          "role": "Back-end development",
+          "tags": [
+            "Django",
+            "Python",
+            "SQLite",
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ],
+          "cta": {
+            "label": "View code",
+            "url": "https://github.com/sagar06657/expense-tracker-django"
+          },
+          "cta2": {
+            "label": "Live demo",
+            "url": "https://github.com/sagar06657/expense-tracker-django"
+          }
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "items": [
+        {
+          "period": "2023 to present",
+          "title": "BCA Student, Lumbini ICT Campus",
+          "bullets": [
+            "Currently pursuing Bachelor in Computer Application.",
+            "Learning full-stack development with focus on front-end technologies.",
+            "Building practical projects with PHP, Django, and Laravel.",
+            "Continuously improving skills in web accessibility and performance."
+          ]
+        },
+        {
+          "period": "2020 to 2021",
+          "title": "High School Graduate",
+          "bullets": [
+            "Completed secondary education with focus on science and mathematics.",
+            "Developed interest in web development and programming."
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "title": "Let's work together",
+      "subtitle": "Have a project, a role, or just a question? Send a message and I'll reply within two working days.",
+      "email": "sa.thapa202@gmail.com",
+      "formSuccess": "Opening your email app. If nothing happens, write to sa.thapa202@gmail.com directly."
+    }
+  }
+}
